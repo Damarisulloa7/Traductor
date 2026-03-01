@@ -1,0 +1,14 @@
+D:\Users\admin\py\Traductor\Traductor\bin\Debug\net10.0\Traductor.exe
+D:\Users\admin\py\Traductor\Traductor\bin\Debug\net10.0\Traductor.deps.json
+D:\Users\admin\py\Traductor\Traductor\bin\Debug\net10.0\Traductor.runtimeconfig.json
+D:\Users\admin\py\Traductor\Traductor\bin\Debug\net10.0\Traductor.dll
+D:\Users\admin\py\Traductor\Traductor\bin\Debug\net10.0\Traductor.pdb
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.AssemblyInfoInputs.cache
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.AssemblyInfo.cs
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.csproj.CoreCompileInputs.cache
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.dll
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\refint\Traductor.dll
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.pdb
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\Traductor.genruntimeconfig.cache
+D:\Users\admin\py\Traductor\Traductor\obj\Debug\net10.0\ref\Traductor.dll
